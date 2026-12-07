@@ -2,4 +2,4 @@ class Solution:
     def isPowerOfTwo(self, n: int) -> bool:
         return n > 0 and n & (n-1) == 0
 
-# refreshed 20261129-100012
+# refreshed 20261207-100035
