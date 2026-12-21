@@ -9,4 +9,4 @@ class Solution:
             return cur
         return max(helper(nums[:-1]), helper(nums[1:]))
 
-# refreshed 20261218-100023
+# refreshed 20261221-100018
