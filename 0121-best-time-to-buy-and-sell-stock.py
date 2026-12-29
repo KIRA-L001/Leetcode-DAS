@@ -7,4 +7,4 @@ class Solution:
             best = max(best, p - low)
         return best
 
-# refreshed 20261212-184138
+# refreshed 20261229-202224
