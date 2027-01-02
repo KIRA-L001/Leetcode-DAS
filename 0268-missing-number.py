@@ -4,4 +4,4 @@ class Solution:
         n = len(nums)
         return n*(n+1)//2 - sum(nums)
 
-# refreshed 20261222-100057
+# refreshed 20270102-100020
